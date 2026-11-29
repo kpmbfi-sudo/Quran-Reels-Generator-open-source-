@@ -1,6 +1,6 @@
 {
-  "total_generated": 220,
-  "last_reciter_idx": 10,
+  "total_generated": 221,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2204,6 +2204,16 @@
       "duration": 52.2,
       "video_id": null,
       "date": "2026-11-28 22:53:29"
+    },
+    {
+      "surah": 80,
+      "surah_name": "عبس",
+      "start_ayah": 8,
+      "end_ayah": 21,
+      "reciter": "ناصر القطامي",
+      "duration": 61.0,
+      "video_id": null,
+      "date": "2026-11-29 07:43:03"
     }
   ]
 }
